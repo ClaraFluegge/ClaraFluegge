@@ -1,7 +1,7 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=142B45&height=190&section=header&text=Clara%20Cristina&fontSize=42&fontColor=FFFFFF&fontAlignY=40&desc=TECNOLOGIA%20%7C%20UX%20%7C%20GEST%C3%83O%20DE%20PROJETOS&descSize=14&descAlignY=65&descColor=DCE4ED" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=142B45&height=190&section=header&text=Clara%20Fluegge&fontSize=42&fontColor=FFFFFF&fontAlignY=40&desc=TECNOLOGIA%20%7C%20UX%20%7C%20GEST%C3%83O%20DE%20PROJETOS&descSize=14&descAlignY=65&descColor=DCE4ED" width="100%" />
 
 </div>
 
